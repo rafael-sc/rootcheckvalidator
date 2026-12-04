@@ -2,7 +2,7 @@
 
 **Última atualização:** 4 de dezembro de 2025  
 **App:** Validador de Root (`com.rafao.rootcheckvalidator`)  
-**Contato:** [SEU_EMAIL@example.com] — substitua antes de publicar a URL na Google Play.
+**Contato:** rafaelcosta@outlook.com
 
 ---
 
@@ -16,7 +16,7 @@ O Validador de Root é uma **ferramenta para desenvolvedores e QA** para executa
 ## 1. Quem somos
 
 Esta política descreve como o aplicativo Validador de Root (“o App”) trata informações.  
-O App é publicado por **[Seu nome ou organização]** para teste e validação do comportamento de detecção de root.
+O App é publicado por **Rafael Costa** para teste e validação do comportamento de detecção de root.
 
 ---
 
@@ -82,7 +82,7 @@ O processamento do scan é local. Como os resultados não são persistidos pelo 
 
 Como não mantemos dados pessoais coletados por este App em nossos servidores, não há dados nossos para acessar, corrigir ou excluir. Você pode desinstalar o App a qualquer momento.
 
-Se acreditar que o App processa dados de forma não descrita aqui, entre em contato: **[SEU_EMAIL@example.com]**.
+Se acreditar que o App processa dados de forma não descrita aqui, entre em contato: **rafaelcosta@outlook.com**.
 
 ---
 
@@ -106,5 +106,5 @@ Podemos atualizar esta política para refletir mudanças no App ou exigências l
 
 ## 11. Contato
 
-**[Seu nome ou organização]**  
-E-mail: **[SEU_EMAIL@example.com]**
+**Rafael Costa**  
+E-mail: **rafaelcosta@outlook.com**

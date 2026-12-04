@@ -2,7 +2,7 @@
 
 **Last updated:** December 4, 2025  
 **App:** Root Check Validator (`com.rafao.rootcheckvalidator`)  
-**Contact:** [YOUR_EMAIL@example.com] — replace before publishing the URL on Google Play.
+**Contact:** rafaelcosta@outlook.com
 
 ---
 
@@ -16,7 +16,7 @@ Root Check Validator is a **developer and QA tool** used to run an embedded **ro
 ## 1. Who we are
 
 This privacy policy describes how the Root Check Validator mobile application (“the App”) handles information.  
-The App is published by **[Your name or organization]** for testing and validation of root-detection behaviour.
+The App is published by **Rafael Costa** for testing and validation of root-detection behaviour.
 
 ---
 
@@ -82,7 +82,7 @@ Scan processing is local. Because results are not persisted by the App, there is
 
 Because we do not hold personal data collected through this App, there is nothing for us to access, correct, or delete on our servers. You may uninstall the App at any time.
 
-If you believe the App processes data in a way not described here, contact us at **[YOUR_EMAIL@example.com]**.
+If you believe the App processes data in a way not described here, contact us at **rafaelcosta@outlook.com**.
 
 ---
 
@@ -106,5 +106,5 @@ We may update this policy to reflect App or legal changes. The “Last updated�
 
 ## 11. Contact
 
-**[Your name or organization]**  
-Email: **[YOUR_EMAIL@example.com]**
+**Rafael Costa**  
+Email: **rafaelcosta@outlook.com**
