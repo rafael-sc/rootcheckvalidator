@@ -1,6 +1,6 @@
 # Política de Privacidade — Validador de Root
 
-**Última atualização:** 4 de dezembro de 2025  
+**Última atualização:** 4 de dezembro de 2026  
 **App:** Validador de Root (`com.rafao.rootcheckvalidator`)  
 **Contato:** rafaelcosta@outlook.com
 

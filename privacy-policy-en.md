@@ -1,6 +1,6 @@
 # Privacy Policy — Root Check Validator
 
-**Last updated:** December 4, 2025  
+**Last updated:** December 4, 2026  
 **App:** Root Check Validator (`com.rafao.rootcheckvalidator`)  
 **Contact:** rafaelcosta@outlook.com
 
